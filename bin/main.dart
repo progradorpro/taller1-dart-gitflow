@@ -1,0 +1,41 @@
+import 'dart:io';
+
+
+void main() {
+  // Lista de productos: cada producto es un Map con nombre, precio y cantidad.
+  final List<Map<String, dynamic>> productos = [];
+  var ejecutando = true;
+
+  while (ejecutando) {
+    print('\n====== CATÁLOGO DE PRODUCTOS ======');
+    print('1. Agregar producto');
+    print('2. Listar productos');
+    print('3. Actualizar producto');
+    print('4. Eliminar producto');
+    print('5. Salir');
+    stdout.write('Seleccione una opción: ');
+
+    final opcion = stdin.readLineSync()?.trim() ?? '';
+
+    switch (opcion) {
+      case '1':
+        print('🚧 Opción en construcción.');
+        break;
+      case '2':
+        print('🚧 Opción en construcción.');
+        break;
+      case '3':
+        print('🚧 Opción en construcción.');
+        break;
+      case '4':
+        print('🚧 Opción en construcción.');
+        break;
+      case '5':
+        print('¡Hasta pronto!');
+        ejecutando = false;
+        break;
+      default:
+        print('⚠ Opción no válida. Elija un número del 1 al 5.');
+    }
+  }
+}
