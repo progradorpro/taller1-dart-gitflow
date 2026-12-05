@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:taller1_dart_gitflow/productos/actualizar_producto.dart';
 import 'package:taller1_dart_gitflow/productos/agregar_producto.dart';
 import 'package:taller1_dart_gitflow/productos/listar_productos.dart';
 
@@ -27,7 +28,7 @@ void main() {
         listarProductos(productos);
         break;
       case '3':
-        print('🚧 Opción en construcción.');
+        actualizarProducto(productos);
         break;
       case '4':
         print('🚧 Opción en construcción.');
