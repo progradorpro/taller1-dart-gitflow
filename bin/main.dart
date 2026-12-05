@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:taller1_dart_gitflow/productos/agregar_producto.dart';
 
 void main() {
   // Lista de productos: cada producto es un Map con nombre, precio y cantidad.
@@ -19,7 +20,7 @@ void main() {
 
     switch (opcion) {
       case '1':
-        print('🚧 Opción en construcción.');
+        agregarProducto(productos);
         break;
       case '2':
         print('🚧 Opción en construcción.');
