@@ -1,0 +1,10 @@
+name: taller1_dart_gitflow
+description: CRUD por consola para el catalogo de productos de una tienda (Dart + Gitflow).
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  lints: ^5.0.0
