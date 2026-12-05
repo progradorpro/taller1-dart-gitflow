@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:taller1_dart_gitflow/productos/actualizar_producto.dart';
 import 'package:taller1_dart_gitflow/productos/agregar_producto.dart';
+import 'package:taller1_dart_gitflow/productos/eliminar_producto.dart';
 import 'package:taller1_dart_gitflow/productos/listar_productos.dart';
 
 void main() {
@@ -31,7 +32,7 @@ void main() {
         actualizarProducto(productos);
         break;
       case '4':
-        print('🚧 Opción en construcción.');
+        eliminarProducto(productos);
         break;
       case '5':
         print('¡Hasta pronto!');
